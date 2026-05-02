@@ -1,0 +1,10 @@
+@font-face{
+    src: url(../fonts/PlayfairDisplay-Italic-VariableFont_wght.ttf);
+    font-family: "Playfair Display";
+    font-weight: 400;
+}
+@font-face{
+    src: url(../fonts/Roboto-MediumItalic.ttf);
+    font-family: "Roboto-MediumItalic";
+    font-weight: 400;
+}
